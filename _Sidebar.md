@@ -18,33 +18,4 @@
       </ul>
       <p>Interdisciplinary and innovative approaches are highly encouraged.</p>
   
-     ## How to Submit
-      <p>
-        Please prepare an abstract (max 300 words) and a short bio (max 100 words).<br>
-        Submit your proposal via email to
-        <a href="mailto:submissions@gpsymposium.org">submissions@gpsymposium.org</a>
-        with the subject line “GPS 2025 Submission”.
-      </p>
-      <p>
-        Include your name, affiliation, and preferred topic area.<br>
-        Accepted presenters will be notified by email.
-      </p>
-   
-      <h2>About the Symposium</h2>
-      <p>
-        The Global Positioning Symposium brings together thought leaders, practitioners, and scholars to explore how individuals and organizations can be strategically positioned for impact in today’s world. Join us for two days of inspiration, learning, and networking.
-      </p>
-   
-
-    <div class="contact">
-      <p>
-        For questions or more information, contact us at
-        <a href="mailto:info@gpsymposium.org">info@gpsymposium.org</a>.
-      </p>
-      <p>
-        <a href="https://github.com/yourusername/your-repo" target="_blank" rel="noopener">View on GitHub</a>
-      </p>
-    </div>
-  </main>
-</body>
-</html>
+    
