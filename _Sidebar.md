@@ -18,7 +18,7 @@
       </ul>
       <p>Interdisciplinary and innovative approaches are highly encouraged.</p>
   
-      <h2>How to Submit</h2>
+     ## How to Submit
       <p>
         Please prepare an abstract (max 300 words) and a short bio (max 100 words).<br>
         Submit your proposal via email to
